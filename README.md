@@ -1,4 +1,5 @@
 # Mini-JPEG for Shadertoy
+<img width="500" height="325" alt="image" src="https://github.com/user-attachments/assets/8a515a7a-a9ad-462b-9d95-5419c4f54e3e" />
 
 Keeps a picture inside the shader's code as a small JPEG, and unpacks it once, on `iFrame == 0`.
 Demo: https://www.shadertoy.com/view/fflfzX
