@@ -1,7 +1,7 @@
 # Mini-JPEG for Shadertoy
 
 Keeps a picture inside the shader's code as a small JPEG, and unpacks it once, on `iFrame == 0`.
-https://www.shadertoy.com/view/fflfzX
+Demo: https://www.shadertoy.com/view/fflfzX
 
 | Part | File | What it does |
 |---|---|---|
